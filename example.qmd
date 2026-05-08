@@ -8,4 +8,4 @@ editor: visual
 
 This is the initial version of my document.
 
-This is a conflict made on main.
+Resolve merge conflict.
